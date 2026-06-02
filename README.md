@@ -1,6 +1,6 @@
-# iClaude for Obsidian
+# Misty for Obsidian
 
-A warm, refined Obsidian theme inspired by Claude's ivory & charcoal palette. Clean, minimal, and comfortable for long reading sessions.
+A soft, warm Obsidian theme with ivory and charcoal tones. Clean, minimal, and comfortable for long reading sessions.
 
 ## Features
 
@@ -8,7 +8,7 @@ A warm, refined Obsidian theme inspired by Claude's ivory & charcoal palette. Cl
 - 🎨 **Warm earth tones** — Terracotta accents, ivory backgrounds, charcoal text
 - 📝 **Distinct typography** — Charter/Songti SC for body, JetBrains Mono for code
 - 💻 **Rich code highlighting** — Distinct colors for keywords, strings, functions, comments
-- 📂 **Claude-style sidebar** — Segmented control with custom icons
+- 📂 **Refined sidebar** — Segmented control with custom icons
 - 🔍 **Polished search** — Focus-ring border with accent glow
 - 📊 **Clean tables & callouts** — Rounded corners, soft shadows, warm borders
 
@@ -25,8 +25,8 @@ A warm, refined Obsidian theme inspired by Claude's ivory & charcoal palette. Cl
 
 ### Manual
 1. Download `theme.css` and `manifest.json`
-2. Copy to `.obsidian/themes/iclaude/` in your vault
-3. Settings → Appearance → Themes → select **iClaude**
+2. Copy to `.obsidian/themes/Misty/` in your vault
+3. Settings → Appearance → Themes → select **Misty**
 
 ## Color Palette
 
@@ -50,9 +50,9 @@ A warm, refined Obsidian theme inspired by Claude's ivory & charcoal palette. Cl
 
 ## Credits
 
-- Inspired by Claude's warm color palette
+- Inspired by warm, soft color palettes
 - Built on the Claude Warm theme foundation
-- No fonts, images, or assets from Anthropic or Apple are included
+- No third-party fonts or assets are bundled
 
 ## License
 
