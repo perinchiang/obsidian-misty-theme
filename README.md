@@ -1,6 +1,6 @@
 # Misty for Obsidian
 
-A soft, warm Obsidian theme with ivory and charcoal tones. Clean, minimal, and comfortable for long reading sessions.
+A soft, warm Obsidian theme with ivory and charcoal tones. Inspired by Claude's warm color palette. Clean, minimal, and comfortable for long reading sessions.
 
 ## Features
 
