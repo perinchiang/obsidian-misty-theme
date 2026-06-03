@@ -14,6 +14,8 @@ A soft, warm Obsidian theme with ivory and charcoal tones. Inspired by Claude's 
 
 ## Screenshots
 
+![Misty theme preview](screenshot.png)
+
 | Light Mode | Dark Mode |
 |:----------:|:---------:|
 | *#FDFDFC editor / #C66344 accent* | *#1B1B1A editor / #D97757 accent* |
@@ -21,7 +23,7 @@ A soft, warm Obsidian theme with ivory and charcoal tones. Inspired by Claude's 
 ## Installation
 
 ### From Obsidian Community Themes
-*Coming soon*
+Misty is submitted for review in the Obsidian Community Themes directory.
 
 ### Manual
 1. Download `theme.css` and `manifest.json`

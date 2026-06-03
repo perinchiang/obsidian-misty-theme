@@ -1,6 +1,7 @@
 {
   "name": "Misty",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minAppVersion": "1.12.0",
-  "author": "Patrick"
+  "author": "Patrick",
+  "screenshot": "screenshot.png"
 }
